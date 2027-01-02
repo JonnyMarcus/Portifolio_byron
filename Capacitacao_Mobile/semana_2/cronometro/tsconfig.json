@@ -1,0 +1,21 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "paths": {
+      "@/*": [
+        "./src/*"
+      ],
+      "@/assets/*": [
+        "./assets/*"
+      ]
+    }
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    "../biscoito_da_sorte/declarations.d.ts",
+    "../biscoito_da_sorte/nativewind-env.d.ts",
+    "nativewind-env.d.ts"
+  ]
+}
